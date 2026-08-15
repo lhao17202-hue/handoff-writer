@@ -1,0 +1,4 @@
+interface:
+  display_name: "Handoff Writer"
+  short_description: "Write concise engineering handoffs"
+  default_prompt: "Use $handoff-writer to summarize this in-progress work into a concise engineering handoff."
